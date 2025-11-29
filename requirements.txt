@@ -1,0 +1,25 @@
+# Core ML / DL
+tensorflow>=2.14.0,<3.0.0
+tensorboard>=2.14.0
+
+# Data science
+numpy>=1.26.0,<2.0.0
+pandas>=2.2.2,<3.0.0
+scipy>=1.11.4,<2.0.0
+
+# Model tooling
+scikit-learn==1.4.2
+joblib>=1.4.2
+threadpoolctl>=3.5.0
+imbalanced-learn>=0.12.0
+
+# I/O, config and storage
+pymongo>=4.5.0
+python-dotenv>=1.0.0
+
+# Optional plotting / diagnostics
+matplotlib>=3.8.0
+seaborn>=0.12.2
+
+# Optional: HDF5 support for model serialization if needed
+h5py>=3.9.0

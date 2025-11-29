@@ -1,0 +1,14 @@
+# Entorno / dependencias
+venv/
+.env
+__pycache__/
+*.py[cod]
+artifacts/*.joblib
+artifacts/*.pkl
+
+
+
+# IDE/OS
+.vscode/
+.idea/
+.DS_Store
